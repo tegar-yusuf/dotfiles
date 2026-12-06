@@ -1,0 +1,49 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 13px;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+}
+window#waybar { background: transparent; color: #cdd6f4; }
+
+#workspaces, #clock, #custom-ram, #network, #custom-audio, #group-power {
+  background: rgba(24, 24, 37, 0.92);
+  border-radius: 10px;
+  padding: 0 12px;
+}
+
+#workspaces { padding: 0 4px; }
+#workspaces button {
+  color: #6c7086;
+  background: transparent;
+  padding: 0 7px;
+  border-radius: 8px;
+  margin: 3px 1px;
+}
+#workspaces button:hover { background: #313244; color: #cdd6f4; }
+#workspaces button.active { background: #89b4fa; color: #11111b; }
+
+#clock { font-weight: bold; }
+#custom-ram { color: #cba6f7; }
+#network { color: #94e2d5; }
+#network.disconnected { color: #f38ba8; }
+#custom-audio { color: #89b4fa; }
+#custom-audio.iem { color: #a6e3a1; }
+#custom-audio.line { color: #89b4fa; }
+#custom-audio.hdmi { color: #f9e2af; }
+#custom-audio.off { color: #f38ba8; }
+
+#custom-power { color: #f38ba8; }
+#custom-logout, #custom-reboot { color: #cdd6f4; padding: 0 8px; }
+#custom-shutdown { color: #f38ba8; padding: 0 8px; }
+#custom-logout:hover, #custom-reboot:hover, #custom-shutdown:hover,
+#custom-power:hover { color: #89b4fa; }
+
+#group-power { padding: 0; }
+#custom-power, #custom-logout, #custom-reboot, #custom-shutdown {
+  padding: 0 12px;
+  min-width: 16px;
+  font-size: 15px;
+}
+#custom-audio.mcn { color: #f9e2af; }

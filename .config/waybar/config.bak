@@ -1,0 +1,52 @@
+[
+  {
+    "output": "HDMI-A-1",
+    "layer": "top",
+    "position": "top",
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["pulseaudio", "network", "tray"],
+
+    "hyprland/workspaces": {
+      "format": "{name}",
+      "on-click": "activate",
+      "all-outputs": false,
+      "persistent-workspaces": {
+        "HDMI-A-1": [1, 2, 3, 4, 5, 6, 7, 8, 9]
+      }
+    },
+
+    "clock": {
+      "locale": "C",
+      "timezone": "Asia/Jakarta",
+      "format": "{:%H:%M}",
+      "format-alt": "{:%A, %d %B %Y}",
+      "tooltip-format": "<tt><small>{calendar}</small></tt>"
+    }
+  },
+  {
+    "output": "DP-1",
+    "layer": "top",
+    "position": "top",
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["tray"],
+
+    "hyprland/workspaces": {
+      "format": "{name}",
+      "on-click": "activate",
+      "all-outputs": false,
+      "persistent-workspaces": {
+        "DP-1": [10]
+      }
+    },
+
+    "clock": {
+      "locale": "C",
+      "timezone": "Asia/Jakarta",
+      "format": "{:%H:%M}",
+      "format-alt": "{:%A, %d %B %Y}",
+      "tooltip-format": "<tt><small>{calendar}</small></tt>"
+    }
+  }
+]

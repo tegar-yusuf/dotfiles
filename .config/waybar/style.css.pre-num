@@ -1,0 +1,94 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font", monospace;
+  font-size: 13px;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+window#waybar {
+  background: transparent;
+  color: #bdbdbd;
+}
+
+/* pulau kiri & kanan: pill mengambang */
+#workspaces,
+#sys,
+#power {
+  background: rgba(10, 10, 10, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 100px;
+  margin: 6px 0 4px 0;
+}
+
+/* workspace: titik kecil, yang aktif memanjang */
+#workspaces {
+  padding: 0 8px;
+}
+#workspaces button {
+  min-width: 8px;
+  min-height: 8px;
+  margin: 11px 4px;
+  padding: 0;
+  background: #4a4a4a;
+  border-radius: 100px;
+  transition: background 200ms ease;
+}
+#workspaces button:hover {
+  background: #8c8c8c;
+}
+#workspaces button.active {
+  min-width: 26px;
+  background: #f0f0f0;
+}
+#workspaces button.urgent {
+  background: #ffffff;
+}
+
+/* jam: notch menggantung dari tepi atas */
+#clock {
+  background: rgba(10, 10, 10, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-top: none;
+  border-radius: 0 0 22px 22px;
+  margin: 0 0 4px 0;
+  padding: 0 30px;
+  color: #f0f0f0;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* sistem */
+#custom-ram,
+#network,
+#custom-audio {
+  padding: 0 12px;
+}
+#network.disconnected {
+  color: #666666;
+}
+#custom-audio:hover,
+#custom-ram:hover,
+#network:hover {
+  color: #ffffff;
+}
+
+/* power: lingkaran, drawer melebar ke kiri */
+#custom-power {
+  padding: 0 9px;
+  color: #f0f0f0;
+}
+.power-child,
+#custom-logout,
+#custom-reboot,
+#custom-shutdown {
+  padding: 0 8px;
+  color: #8c8c8c;
+}
+#custom-logout:hover,
+#custom-reboot:hover,
+#custom-shutdown:hover {
+  color: #ffffff;
+}

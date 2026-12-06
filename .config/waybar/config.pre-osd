@@ -1,0 +1,97 @@
+[
+  {
+    "output": "HDMI-A-1",
+    "layer": "top",
+    "position": "top",
+    "height": 40,
+    "margin-left": 12,
+    "margin-right": 12,
+    "spacing": 8,
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["group/sys", "group/power"],
+
+    "hyprland/workspaces": {
+      "format": "{name}",
+      "on-click": "activate",
+      "all-outputs": false,
+      "persistent-workspaces": { "HDMI-A-1": [1, 2, 3, 4, 5, 6, 7, 8, 9] }
+    },
+
+    "clock": {
+      "locale": "C",
+      "timezone": "Asia/Jakarta",
+      "interval": 1,
+      "format": "{:%H:%M:%S}",
+      "format-alt": "{:%A, %d %B %Y}",
+      "tooltip": false
+    },
+
+    "group/sys": {
+      "orientation": "horizontal",
+      "modules": ["custom/ram", "network", "custom/audio"]
+    },
+
+    "custom/ram": {
+      "exec": "/home/waru/.local/bin/ram-graph",
+      "return-type": "json"
+    },
+
+    "network": {
+      "interface": "br0",
+      "interval": 5,
+      "format-ethernet": "󰈀",
+      "format-alt": "󰈀 {ipaddr}",
+      "format-disconnected": "󰈀 off",
+      "tooltip-format": "{ifname}: {ipaddr}/{cidr}"
+    },
+
+    "custom/audio": {
+      "exec": "/home/waru/.local/bin/audio-status",
+      "return-type": "json",
+      "on-click": "/home/waru/.local/bin/audio-toggle",
+      "on-scroll-up": "pactl set-sink-volume @DEFAULT_SINK@ +5%",
+      "on-scroll-down": "pactl set-sink-volume @DEFAULT_SINK@ -5%"
+    },
+
+    "group/power": {
+      "orientation": "inherit",
+      "drawer": {
+        "transition-duration": 300,
+        "transition-left-to-right": false,
+        "children-class": "power-child"
+      },
+      "modules": ["custom/power", "custom/logout", "custom/reboot", "custom/shutdown"]
+    },
+    "custom/power":    { "format": "\uf011", "tooltip": false },
+    "custom/logout":   { "format": "\uf08b", "tooltip": false, "on-click": "loginctl terminate-user $USER" },
+    "custom/reboot":   { "format": "\uf021", "tooltip": false, "on-click": "loginctl reboot" },
+    "custom/shutdown": { "format": "\uf011", "tooltip": false, "on-click": "loginctl poweroff" }
+  },
+  {
+    "output": "DP-1",
+    "layer": "top",
+    "position": "top",
+    "height": 40,
+    "margin-left": 12,
+    "margin-right": 12,
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+
+    "hyprland/workspaces": {
+      "format": "{name}",
+      "on-click": "activate",
+      "all-outputs": false,
+      "persistent-workspaces": { "DP-1": [10] }
+    },
+
+    "clock": {
+      "locale": "C",
+      "timezone": "Asia/Jakarta",
+      "interval": 1,
+      "format": "{:%H:%M:%S}",
+      "format-alt": "{:%A, %d %B %Y}",
+      "tooltip": false
+    }
+  }
+]
