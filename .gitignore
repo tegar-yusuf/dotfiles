@@ -4,3 +4,5 @@
 *.pre-*
 *.backup*
 .zsh_history
+.config/waybar/backup-*/
+.config/waybar/old/
