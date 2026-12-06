@@ -1,0 +1,81 @@
+[
+  {
+    "output": "HDMI-A-1",
+    "layer": "top",
+    "position": "top",
+    "modules-left": [
+      "hyprland/workspaces"
+    ],
+    "modules-center": [
+      "clock"
+    ],
+    "modules-right": [
+      "custom/audio",
+      "network",
+      "tray"
+    ],
+    "hyprland/workspaces": {
+      "format": "{name}",
+      "on-click": "activate",
+      "all-outputs": false,
+      "persistent-workspaces": {
+        "HDMI-A-1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "clock": {
+      "locale": "C",
+      "timezone": "Asia/Jakarta",
+      "format": "{:%H:%M}",
+      "format-alt": "{:%A, %d %B %Y}",
+      "tooltip-format": "<tt><small>{calendar}</small></tt>"
+    },
+    "custom/audio": {
+      "exec": "/home/waru/.local/bin/audio-status",
+      "return-type": "json",
+      "on-click": "/home/waru/.local/bin/audio-toggle",
+      "on-scroll-up": "pactl set-sink-volume @DEFAULT_SINK@ +5%",
+      "on-scroll-down": "pactl set-sink-volume @DEFAULT_SINK@ -5%"
+    }
+  },
+  {
+    "output": "DP-1",
+    "layer": "top",
+    "position": "top",
+    "modules-left": [
+      "hyprland/workspaces"
+    ],
+    "modules-center": [
+      "clock"
+    ],
+    "modules-right": [
+      "tray"
+    ],
+    "hyprland/workspaces": {
+      "format": "{name}",
+      "on-click": "activate",
+      "all-outputs": false,
+      "persistent-workspaces": {
+        "DP-1": [
+          10
+        ]
+      }
+    },
+    "clock": {
+      "locale": "C",
+      "timezone": "Asia/Jakarta",
+      "format": "{:%H:%M}",
+      "format-alt": "{:%A, %d %B %Y}",
+      "tooltip-format": "<tt><small>{calendar}</small></tt>"
+    }
+  }
+]

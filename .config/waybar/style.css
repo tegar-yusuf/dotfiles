@@ -1,0 +1,85 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font", monospace;
+  font-size: 13px;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  margin: 0;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+window#waybar {
+  background: #0a0a0a;
+  color: #bdbdbd;
+  border-bottom: 1px solid #3a3a3a;
+}
+
+/* workspace: kotak rata ala i3 */
+#workspaces button {
+  min-width: 24px;
+  padding: 0 8px;
+  background: transparent;
+  color: #6e6e6e;
+  border-right: 1px solid #2a2a2a;
+}
+#workspaces button:first-child {
+  border-left: 1px solid #2a2a2a;
+}
+#workspaces button:hover {
+  background: #1c1c1c;
+  color: #f0f0f0;
+}
+#workspaces button.active {
+  background: #f0f0f0;
+  color: #0a0a0a;
+  font-weight: bold;
+}
+#workspaces button.urgent {
+  background: #3a3a3a;
+  color: #ffffff;
+}
+
+#clock {
+  padding: 0 16px;
+  color: #f0f0f0;
+  font-weight: bold;
+  border-left: 1px solid #2a2a2a;
+  border-right: 1px solid #2a2a2a;
+}
+
+/* modul kanan: dipisah garis tipis */
+#custom-ram,
+#network,
+#custom-audio,
+#custom-power {
+  padding: 0 12px;
+  border-left: 1px solid #2a2a2a;
+}
+#network.disconnected {
+  color: #666666;
+}
+#custom-ram:hover,
+#network:hover,
+#custom-audio:hover {
+  background: #1c1c1c;
+  color: #ffffff;
+}
+
+#custom-power {
+  color: #f0f0f0;
+}
+.power-child,
+#custom-logout,
+#custom-reboot,
+#custom-shutdown {
+  padding: 0 10px;
+  color: #8c8c8c;
+  border-left: 1px solid #2a2a2a;
+}
+#custom-logout:hover,
+#custom-reboot:hover,
+#custom-shutdown:hover {
+  background: #1c1c1c;
+  color: #ffffff;
+}

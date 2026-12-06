@@ -1,0 +1,14 @@
+{
+    "layer": "top",
+    "position": "top",
+    "output": "HDMI-A-1",
+    "height": 35,
+    "spacing": 5,
+    "modules-left": ["hyprland/workspaces"],
+    "hyprland/workspaces": {
+        "format": "{name}",
+        "all-outputs": false,
+        "disable-scroll": true,
+        "on-click": "activate"
+    }
+}

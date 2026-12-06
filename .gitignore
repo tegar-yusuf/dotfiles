@@ -1,0 +1,6 @@
+*.bak
+*.bak.*
+*.bak[0-9]
+*.pre-*
+*.backup*
+.zsh_history
